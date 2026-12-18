@@ -8,3 +8,61 @@ main>section,main>.prose,main>.contact-grid{margin-top:50px}.section-heading{mar
 .site-footer{max-width:1048px;margin:auto;padding:38px 36px 25px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:20px}.site-footer p{font-size:11px;color:var(--muted);margin-top:16px}.footer-links{display:flex;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end;gap:10px 22px}.footer-links a{font-size:12px;text-decoration:none}.site-footer small{grid-column:1/-1;font-size:10px;color:var(--muted)}
 @media(min-width:1300px){.hero{height:390px}}@media(max-width:700px){.header-inner{min-height:72px;padding:14px 22px;gap:14px;flex-wrap:wrap}.header-inner .brand{font-size:31px;margin-right:auto}.menu-toggle{display:block;font-size:12px}.header-inner nav{display:none;order:4;width:100%;margin:0;gap:0;flex-direction:column;border-top:1px solid var(--line);padding:8px 0}.header-inner nav.is-open{display:flex}.header-inner nav a{padding:10px 0}.header-inner nav a[aria-current]{box-shadow:none;text-decoration:underline}.theme-toggle{min-width:73px;font-size:11px}main{padding:40px 22px 55px}.welcome .eyebrow{font-size:9px;letter-spacing:.085em}.welcome h1{font-size:67px}.welcome-line{font-size:24px}.intro,.page-intro>p:last-child{font-size:15px}.hero{height:265px;margin-top:26px}.hero img{object-position:75% bottom}.hero figcaption{left:13px;bottom:14px;font-size:10px;padding:4px 7px}.affiliations{gap:25px;padding-block:22px}.affiliations>img,.affiliations .slot{width:52px;height:42px}.affiliations img{height:42px;padding:5px}.project-grid{gap:27px 16px}.tile-label h3{font-size:18px}.tile-label span{font-size:9px;letter-spacing:.035em}.project-tile>img{padding:10px}.timeline-entry{grid-template-columns:1fr;gap:12px;padding:23px 0}.timeline-meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.timeline-meta .education{margin:0}.timeline-content h3{font-size:21px}.timeline-content h3 span{font-size:16px}.timeline-image,.slot[data-kind=timeline] img{height:155px;margin:12px 0}.timeline-content>p{font-size:13px}.home-work{margin-top:40px}.section-heading h2{font-size:29px}.exits{gap:24px;font-size:13px}.filters{gap:3px}.filters button{font-size:11px;padding:7px 10px}.machine{grid-template-columns:1fr;gap:20px}.machine>img{height:230px}.project-lead,.slot[data-kind=lead] img{padding:16px}.other-projects .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-copy{font-size:16px}.prose{font-size:16px}.contact-grid{grid-template-columns:1fr;gap:35px}.contact-links a{font-size:20px}.resume-section{grid-template-columns:1fr;gap:5px}.resume-section h2{font-size:28px}.resume-list{font-size:13px}.site-footer{margin:0 22px;padding:30px 0 20px;grid-template-columns:1fr}.footer-links{justify-content:flex-start}.thought-controls{flex-wrap:wrap}h1{font-size:45px}.page-intro{margin-bottom:30px}.page-intro h1{overflow-wrap:anywhere}.project-pagination{font-size:12px}.photo-grid{gap:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}@media print{.site-header,.site-footer,.filters,.exits{display:none}main{max-width:none;padding:0}body{background:white;color:black}.project-grid{break-inside:avoid}}
+
+/* Home-only visual revision; shared pages retain their existing styles. */
+.home-page main{max-width:none;padding:0 0 72px}
+.home-page main>.affiliations,.home-page main>.journey,.home-page main>.home-work,.home-page main>.exits{width:calc(100% - 72px);max-width:976px;margin-inline:auto}
+.home-page .hero{isolation:isolate;width:100%;height:clamp(500px,56.28vw,850px);margin:0;border:0;border-radius:0;background:url('../images/workspace-background-v1.jpg') center/cover no-repeat}
+:root[data-theme=night] .home-page .hero{background-blend-mode:normal;background-color:transparent}
+.home-page .hero::before{content:'';position:absolute;inset:0 0 0 47%;z-index:-1;background:linear-gradient(90deg,transparent,rgba(12,24,35,.72) 14%,rgba(12,24,35,.83))}
+.home-page .hero-person{position:absolute;left:17%;bottom:4%;height:82%;aspect-ratio:560/1747}
+.home-page .hero-person::before{content:'';position:absolute;bottom:-.5%;left:3%;width:94%;height:3%;background:#231d19a6;border-radius:50%;filter:blur(7px);z-index:-1}
+.home-page .hero-person img{height:100%;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(3px 3px 3px #211a171c)}
+.home-page .hero .welcome{position:absolute;left:55%;right:5%;top:50%;transform:translateY(-50%);max-width:590px;color:#fff}
+.home-page .hero .eyebrow{color:#e4edf4;font-size:12px;letter-spacing:.1em}
+.home-page .hero h1{font-size:clamp(48px,6.2vw,92px);margin:18px 0 24px}
+.home-page .hero .name-dot{color:#c2d9e9}
+.home-page .hero .welcome-line{font-size:clamp(24px,2.6vw,38px);line-height:1.4}
+.home-page .hero .welcome-line em{color:#e3edf4}
+.home-page .hero .intro{color:#e4edf4;font-size:16px;max-width:470px}
+.home-page .hero figcaption{position:static;display:inline-block;margin-top:10px;padding:0;background:transparent;color:#e4edf4;font-size:12px;letter-spacing:.03em}
+.home-page main>.journey{margin-top:55px;padding-top:0}
+.home-page .journey .eyebrow,.home-page .journey h3,.home-page .timeline-meta,.home-page .timeline-meta p,.home-page .timeline-hover-caption,.home-page .timeline-hover-caption a{font-size:14px}
+.home-page .journey h2{font-size:32px}
+.home-page .timeline-entry{grid-template-columns:190px minmax(0,1fr);gap:36px;align-items:center;padding:26px 0}
+.home-page .timeline-meta{display:block;color:var(--muted)}
+.home-page .timeline-meta .milestone-identity{display:flex;align-items:center;min-height:64px;margin:0 0 15px;font-family:inherit;font-weight:600;color:var(--ink)}
+.home-page .milestone-logo{width:115px;height:64px;object-fit:contain;object-position:left center;background:#fff;border-radius:10px;padding:9px}
+.home-page .timeline-meta .milestone-years{margin:0 0 5px;font-weight:500}
+.home-page .timeline-meta .milestone-role{margin:0;font-weight:400;color:var(--muted);max-width:185px}
+.home-page .milestone-frame{position:relative;height:230px;border:1px solid var(--line);border-radius:22px;background:var(--soft);box-shadow:0 5px 17px #172f4510;transition:transform 180ms ease,box-shadow 180ms ease;outline-offset:5px}
+.home-page .milestone-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;padding:9px;height:100%;border-radius:inherit}
+.home-page .collage-1{grid-template-columns:1fr;grid-template-rows:1fr}
+.home-page .collage-5{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-page .collage-5 .collage-tile:first-child{grid-row:span 2}
+.home-page .collage-tile{min-width:0;min-height:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:12px}
+.home-page .collage-tile img{width:100%;height:100%;object-fit:contain;padding:5px;transition:opacity 180ms ease}
+.home-page .timeline-hover-caption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center;line-height:1.55;color:var(--ink);background:color-mix(in srgb,var(--soft) 85%,transparent);border-radius:inherit;opacity:0;transform:translateY(5px);transition:opacity 180ms ease,transform 180ms ease;pointer-events:none}
+.home-page .timeline-hover-caption .read-more{margin-top:12px}
+.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active){transform:scale(1.025);box-shadow:0 8px 24px #172f4524;border-color:var(--accent);z-index:1}
+.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active) .collage-tile img{opacity:.13}
+.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active) .timeline-hover-caption{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:700px){
+  .home-page main>.affiliations,.home-page main>.journey,.home-page main>.home-work,.home-page main>.exits{width:calc(100% - 44px)}
+  .home-page .hero{height:auto;min-height:0;display:flex;flex-direction:column;padding-top:56.28%;background-size:100% auto;background-position:center top;background-color:#172f45;overflow:visible}
+  .home-page .hero::before{display:none}
+  .home-page .hero-person{top:2.5vw;bottom:auto;left:24%;height:51vw;max-height:none}
+  .home-page .hero .welcome{position:relative;inset:auto;transform:none;max-width:none;padding:30px 24px 32px;background:#172f45}
+  .home-page .hero h1{font-size:clamp(42px,13.8vw,54px);margin:12px 0 18px}
+  .home-page .hero .eyebrow{font-size:10px}
+  .home-page .hero .welcome-line{font-size:26px}
+  .home-page .hero .intro{font-size:14px}
+  .home-page .timeline-entry{grid-template-columns:1fr;gap:18px;padding:28px 0}
+  .home-page .timeline-meta{display:grid;grid-template-columns:130px 1fr;column-gap:18px;align-items:center}
+  .home-page .timeline-meta .milestone-identity{grid-row:span 2;margin:0;min-height:64px}
+  .home-page .timeline-meta .milestone-years{align-self:end;margin-bottom:4px}
+  .home-page .timeline-meta .milestone-role{align-self:start;max-width:none}
+  .home-page .milestone-frame{height:210px;border-radius:20px}
+  .home-page .timeline-hover-caption{padding:17px}
+}
+@media(prefers-reduced-motion:reduce){.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active){transform:none}}
