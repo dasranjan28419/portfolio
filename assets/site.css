@@ -35,16 +35,16 @@ main>section,main>.prose,main>.contact-grid{margin-top:50px}.section-heading{mar
 .home-page .milestone-logo{width:115px;height:64px;object-fit:contain;object-position:left center;background:#fff;border-radius:10px;padding:9px}
 .home-page .timeline-meta .milestone-years{margin:0 0 5px;font-weight:500}
 .home-page .timeline-meta .milestone-role{margin:0;font-weight:400;color:var(--muted);max-width:185px}
-.home-page .milestone-frame{position:relative;height:230px;border:1px solid var(--line);border-radius:22px;background:var(--soft);box-shadow:0 5px 17px #172f4510;transition:transform 180ms ease,box-shadow 180ms ease;outline-offset:5px}
-.home-page .milestone-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;padding:9px;height:100%;border-radius:inherit}
+.home-page .milestone-frame{position:relative;height:230px;border:0;border-radius:22px;background:transparent;box-shadow:none;transition:transform 180ms ease,box-shadow 180ms ease;outline-offset:5px}
+.home-page .milestone-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;padding:0;height:100%;border-radius:inherit}
 .home-page .collage-1{grid-template-columns:1fr;grid-template-rows:1fr}
 .home-page .collage-5{grid-template-columns:repeat(3,minmax(0,1fr))}
 .home-page .collage-5 .collage-tile:first-child{grid-row:span 2}
-.home-page .collage-tile{min-width:0;min-height:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:12px}
-.home-page .collage-tile img{width:100%;height:100%;object-fit:contain;padding:5px;transition:opacity 180ms ease}
+.home-page .collage-tile{min-width:0;min-height:0;overflow:hidden;background:transparent;border:0;border-radius:12px}
+.home-page .collage-tile img{width:100%;height:100%;object-fit:contain;padding:0;transition:opacity 180ms ease}
 .home-page .timeline-hover-caption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;text-align:center;line-height:1.55;color:var(--ink);background:color-mix(in srgb,var(--soft) 85%,transparent);border-radius:inherit;opacity:0;transform:translateY(5px);transition:opacity 180ms ease,transform 180ms ease;pointer-events:none}
 .home-page .timeline-hover-caption .read-more{margin-top:12px}
-.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active){transform:scale(1.025);box-shadow:0 8px 24px #172f4524;border-color:var(--accent);z-index:1}
+.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active){transform:scale(1.025);z-index:1}
 .home-page .milestone-frame:is(:hover,:focus,:focus-within,:active) .collage-tile img{opacity:.13}
 .home-page .milestone-frame:is(:hover,:focus,:focus-within,:active) .timeline-hover-caption{opacity:1;transform:none;pointer-events:auto}
 @media(max-width:700px){
