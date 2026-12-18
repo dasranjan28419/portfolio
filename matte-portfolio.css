@@ -573,3 +573,8 @@ body[data-theme=night] .portrait-cutout img { filter: drop-shadow(0 0 2px #ffe6b
 .thought-form fieldset { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 10px; }
 .thought-form fieldset[hidden] { display: none; }
 .thought-form input[type=password] { width: 100%; min-width: 0; padding: 9px 11px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); font: inherit; }
+
+/* Standalone replacement images use their full frame, without screenshot offsets. */
+.archive-photo .archive-viewport.direct-image { inset: 0; width: 100%; height: 100%; transform: none; aspect-ratio: auto !important; }
+.archive-viewport.direct-image img { position: static; width: 100%; height: 100%; max-width: 100%; object-fit: contain; }
+.timeline-photo .archive-viewport.direct-image img { object-fit: cover; }
