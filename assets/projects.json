@@ -1,0 +1,256 @@
+[
+  {
+    "slug": "oral-dose-packaging",
+    "title": "Oral Dose Packaging Machinery",
+    "category": "Industry",
+    "cover": "images/industrial_projects_images/uns.png",
+    "source": "unscrambler-200-bpm",
+    "paragraphs": [
+      "Unscrambler design optimization at Parle Global Technologies.",
+      "Increased output to 200 bottles per minute.",
+      "Reduced overall weight by 20%.",
+      "Enhanced modularity."
+    ],
+    "skills": [
+      "Machine design",
+      "Material selection",
+      "Design validation",
+      "Modular structures"
+    ],
+    "machines": [
+      {
+        "title": "Unscrambler 200 bpm",
+        "image": "images/industrial_projects_images/uns.png",
+        "paragraphs": [
+          "Unscrambler design optimization at Parle Global Technologies.",
+          "Increased output to 200 bottles per minute.",
+          "Reduced overall weight by 20%.",
+          "Enhanced modularity."
+        ],
+        "employer": "Parle Global Technologies"
+      },
+      {
+        "title": "Inverted AirJet Cleaner",
+        "image": "images/industrial_projects_images/aj.png",
+        "paragraphs": [
+          "Rotary air-jet cleaner design work at Parle.",
+          "Handled bottles of varied shapes and sizes.",
+          "Output of 120 bottles per minute.",
+          "Inverted bottle cleaning."
+        ],
+        "employer": "Parle Global Technologies"
+      },
+      {
+        "title": "8-Station Indexing Platform",
+        "image": "images/industrial_projects_images/monoblock.png",
+        "paragraphs": [],
+        "employer": "Parle Global Technologies"
+      },
+      {
+        "title": "Count Verification Machine",
+        "image": "images/industrial_projects_images/pcvm.png",
+        "paragraphs": [],
+        "employer": "Parle Global Technologies"
+      },
+      {
+        "title": "Inline Capper",
+        "image": "images/industrial_projects_images/incapp.png",
+        "paragraphs": [],
+        "employer": "Parle Global Technologies"
+      }
+    ]
+  },
+  {
+    "slug": "cantilever-beam-app",
+    "title": "Cantilever Beam App",
+    "category": "Teaching & Tools",
+    "cover": "images/display/cant_beam_app.webp",
+    "source": "cantilever-beam-app",
+    "paragraphs": [
+      "Interactive cantilever-bending teaching work.",
+      "An interactive pedagogical GUI in MATLAB.",
+      "Nonlinear rod-bending theory.",
+      "Real-time cantilever visualization under different loading conditions.",
+      "Related conference paper accepted for ASME-IDETC 2025."
+    ],
+    "skills": [
+      "MATLAB",
+      "Nonlinear rod theory",
+      "Interactive visualization",
+      "Engineering education"
+    ],
+    "demo": "https://dasranjan28419.github.io/Beam_Explorer"
+  },
+  {
+    "slug": "ground-reaction-forces",
+    "title": "Ground Reaction Forces",
+    "category": "Research",
+    "cover": "images/display/graphical-abstract.webp",
+    "source": "grf-estimation",
+    "paragraphs": [
+      "Estimating ground reaction forces in human gait.",
+      "OpenSim and center-of-mass dynamics.",
+      "Estimation using gait kinematic data.",
+      "Poster and technical presentation at IMECE 2024.",
+      "A related manuscript is listed as in preparation."
+    ],
+    "skills": [
+      "OpenSim",
+      "Center-of-mass dynamics",
+      "Gait kinematics",
+      "Force estimation"
+    ]
+  },
+  {
+    "slug": "delay-induced-instability",
+    "title": "Delay-Induced Instability",
+    "category": "Research",
+    "cover": "images/display/keck_graphical_abstract_poster_ranjan.webp",
+    "source": "delay-induced-instability",
+    "paragraphs": [
+      "Feedback delay as a mechanism underlying motor instability in neuromotor systems.",
+      "2026 KECK Foundation Award Fellowship.",
+      "Research focus on feedback delay and motor instability.",
+      "A related student report explores control strategies for feedback delays."
+    ],
+    "skills": [
+      "Biomechanics",
+      "Feedback control",
+      "Nonlinear dynamics",
+      "Musculoskeletal modeling"
+    ]
+  },
+  {
+    "slug": "paint-dispenser",
+    "title": "Modular Paint Dispensing Machine",
+    "category": "Industry",
+    "cover": "images/slots/projects/paint-dispenser-cover.webp",
+    "source": "modular-paint-dispensing",
+    "paragraphs": [
+      "System design and development of a modular paint dispenser.",
+      "Base dispensing.",
+      "Colorant dispensing.",
+      "Modular sheet-metal structure."
+    ],
+    "skills": [
+      "Machine design",
+      "Sheet-metal design",
+      "Dispensing systems",
+      "Modular structures"
+    ],
+    "parked": true
+  },
+  {
+    "slug": "microreactor",
+    "title": "Microreactor Setup",
+    "category": "Industry",
+    "cover": "images/slots/projects/microreactor-cover.webp",
+    "source": "glue-microreactor",
+    "paragraphs": [
+      "Micro-reactor solutions for continuous-manufacturing upgrades at Pidilite.",
+      "Identified technological-upgrade opportunities.",
+      "Introduced modularity into process engineering.",
+      "Supported scalability in continuous manufacturing."
+    ],
+    "skills": [
+      "Process engineering",
+      "Microreactors",
+      "Modular systems",
+      "Continuous manufacturing"
+    ],
+    "parked": true
+  },
+  {
+    "slug": "scara",
+    "title": "SCARA Robot Integration",
+    "category": "Industry",
+    "cover": "images/slots/projects/scara-cover.webp",
+    "source": "scara-vial-packaging",
+    "paragraphs": [],
+    "skills": [],
+    "parked": true
+  },
+  {
+    "slug": "dosa",
+    "title": "Dosa Making Machine",
+    "category": "Industry",
+    "cover": "images/slots/projects/dosa-cover.webp",
+    "source": "dosa-making-machine",
+    "paragraphs": [],
+    "skills": [],
+    "parked": true
+  },
+  {
+    "slug": "gait-rl",
+    "title": "Simulating Human Gait",
+    "category": "Research",
+    "cover": "images/slots/projects/gait-rl-cover.webp",
+    "source": "human-gait-simulation",
+    "paragraphs": [
+      "Graduate work on reinforcement learning and human gait.",
+      "A computational approach to neuromuscular control deficiencies.",
+      "Course project in Multibody Dynamics.",
+      "Presented at ASME-IDETC 2025."
+    ],
+    "skills": [
+      "Reinforcement learning",
+      "Human gait",
+      "Multibody dynamics",
+      "Neuromuscular control"
+    ],
+    "parked": true
+  },
+  {
+    "slug": "parkinsons",
+    "title": "Parkinson’s Gait",
+    "category": "Research",
+    "cover": "images/slots/projects/parkinsons-cover.webp",
+    "source": "parkinsons-interpretability",
+    "paragraphs": [
+      "Independent research on Parkinsonian gait and nonlinear dynamics.",
+      "Parkinsonian gait identification for a Nonlinear Control course project.",
+      "Diagnostic and therapeutic approaches to Parkinsonian gait.",
+      "Related work presented at ASME-IDETC 2025."
+    ],
+    "skills": [
+      "Nonlinear control",
+      "Gait analysis",
+      "Machine learning",
+      "Biomechanics"
+    ],
+    "parked": true
+  },
+  {
+    "slug": "vta",
+    "title": "Virtual Teaching Assistant",
+    "category": "Teaching & Tools",
+    "cover": "images/slots/projects/vta-cover.webp",
+    "source": "virtual-teaching-assistant",
+    "paragraphs": [
+      "An AI-based virtual teaching assistant supporting student learning.",
+      "Developed AE-171 VTA for Aerospace Structures and Materials.",
+      "Designed related lab coursework.",
+      "Presented at “Demystifying AI in Academia” on March 14, 2025.",
+      "Developed with guidance and contributions from Dr. Sachin Goyal and Dr. Francesco Danzi.",
+      "AI-based virtual teaching assistant.",
+      "Aerospace Structures and Materials coursework."
+    ],
+    "skills": [
+      "AI teaching tools",
+      "Lab-course design",
+      "Engineering education",
+      "Student support"
+    ],
+    "parked": true
+  },
+  {
+    "slug": "ai-companion",
+    "title": "AI Learning Companion",
+    "category": "Teaching & Tools",
+    "cover": "images/slots/projects/ai-companion-cover.webp",
+    "source": "ai-learning-companion",
+    "paragraphs": [],
+    "skills": [],
+    "parked": true
+  }
+]
