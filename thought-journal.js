@@ -42,6 +42,7 @@
       if (!response.ok) throw new Error('Fetch failed');
       entries = validate(await response.json());
       try { localStorage.setItem(cacheKey, JSON.stringify(entries)); } catch { /* Cache is optional. */ }
+      if (status.textContent.startsWith('Offline')) status.textContent = '';
       return true;
     } catch {
       status.textContent = 'Offline or unable to load thoughts. Showing cached entries from the last 7 days, if available.';
