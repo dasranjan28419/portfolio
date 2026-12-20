@@ -1,0 +1,20 @@
+{
+  "document_id": "1mf7UOK1fyJYAL2p9N4_ceoVYQ8hj4R4vHQuW1zNfr9Y",
+  "required_sections": ["Awards and Fellowships", "Publications"],
+  "legacy_section_titles": {
+    "RESEARCH INTERESTS": "Research interests",
+    "RESEARCH PROFILE": "Research profile",
+    "FELLOWSHIPS, AWARDS, AND HONORS": "Awards and Fellowships",
+    "RESEARCH EXPERIENCE": "Research experience",
+    "TEACHING EXPERIENCE": "Teaching experience",
+    "STUDENT MENTORING": "Student mentoring",
+    "PROFESSIONAL EXPERIENCE": "Professional experience",
+    "PUBLICATIONS": "Publications",
+    "COURSE PROJECTS/REPORTS": "Course projects and reports",
+    "PROFESSIONAL SERVICE": "Professional service",
+    "ENGINEERING EDUCATION SCHOLARSHIP AND OUTREACH": "Engineering education scholarship and outreach",
+    "WORSHOPS (ORGANIZED AND ATTENDED)": "Workshops and community service"
+  },
+  "legacy_subheadings": ["Fellowships", "Awards and Honors", "Journal Articles (Published)", "Journal Articles (Submitted/Under Review)", "Journal Articles (In Preparations)", "Conference Papers and Abstracts", "Peer Reviewer", "Organized", "Attended"],
+  "legacy_subheading_prefixes": ["Ph.D.", "Data Scientist Certification,", "M.Tech,", "B.Tech,", "M.Tech Research", "B.Tech Research", "University of California, Merced July", "NCAIR –", "Pidilite Industries Private Limited", "Parle Global Technologies Private Limited", "Jamalpur Locomotive Workshop"]
+}

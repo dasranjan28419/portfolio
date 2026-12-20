@@ -66,3 +66,18 @@ main>section,main>.prose,main>.contact-grid{margin-top:50px}.section-heading{mar
   .home-page .timeline-hover-caption{padding:17px}
 }
 @media(prefers-reduced-motion:reduce){.home-page .milestone-frame:is(:hover,:focus,:focus-within,:active){transform:none}}
+
+/* A single caption supplies hover text; alt remains an image description. */
+.home-page .milestone-frame,
+.home-page .milestone-collage,
+.home-page .collage-tile,
+.home-page .timeline-hover-caption,
+.home-page .timeline-hover-caption::before,
+.home-page .timeline-hover-caption::after,
+[role="tooltip"], [role="tooltip"]::before, [role="tooltip"]::after,
+.tooltip-arrow { border-radius: 0; }
+.resume-content { min-width: 0; font-size: 14px; line-height: 1.75; }
+.resume-subheading { font-size: 20px; line-height: 1.4; margin: 26px 0 12px; }
+.resume-content > .resume-subheading:first-child { margin-top: 0; }
+.resume-content p { overflow-wrap: anywhere; }
+.resume-list .resume-list { margin-top: 12px; }

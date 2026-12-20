@@ -38,6 +38,26 @@ The page preserves Revisit a date, Newer, and Older and adds All dates. It shows
 
 Shared header/footer sources are in `templates/`; after editing them, run `python3 tools/sync_frame.py` to update the static copies. This optional maintenance step requires only Python’s standard library. Shared global behavior and styles are in `assets/site.js` and `assets/site.css`. All pages carry the same accessible header/footer markup, five main links, and Day/Night control. Static page content remains readable without JavaScript; dynamic slots, filter enhancements, Thoughts, and previous/next require JavaScript. The initial four project tiles are included in the HTML.
 
-## Deployment
+## Deployment and resume sync
 
-This folder is a separate checkout of `dasranjan28419/portfolio` on a feature branch. Review before merging; nothing here changes the existing live checkout. Keep approval files, `_archive/`, and `tools/` out of any deployed site artifact. `python3 tools/package_site.py` creates a runtime-only ZIP in `/tmp/portfolio-v2-site.zip` without changing or publishing the site. This is a packaging helper, not a required build step. The ZIP can also be extracted and served by any static host.
+GitHub Pages is deployed from `main` by `.github/workflows/deploy.yml`. The static HTML/CSS/JavaScript stack is unchanged. `tools/build_site.py` packages only runtime directories; drafts, archives, review files, tests, templates, and tooling are excluded from the Pages artifact.
+
+The pre-update live version is preserved on `backup-before-update`.
+
+The resume source is the existing [Google Doc](https://docs.google.com/document/d/1mf7UOK1fyJYAL2p9N4_ceoVYQ8hj4R4vHQuW1zNfr9Y/edit). The document currently permits anonymous DOCX export, so no document credential is required. The document ID and compatibility labels are in `tools/resume-source.json`.
+
+`Sync resume` runs every Monday at **16:23 UTC** (08:23 PST / 09:23 PDT), and can be run manually from GitHub Actions. It fetches the DOCX, parses its structure, and updates only `assets/resume.json` and the marked region in `resume/index.html`. It commits only if those files differ. After a changed sync it explicitly dispatches the Pages deployment, since a built-in `GITHUB_TOKEN` push does not trigger another push workflow. No PAT is needed. GitHub provisions the workflow token; never commit credentials. Repository rules must permit the workflow to push to the default branch.
+
+For new document content, use **Heading 1** for sections, **Heading 2** for subheadings, deeper heading levels when needed, and real bulleted/numbered lists for items. Both numbered and bulleted source entries render as resume bullets. Paragraphs remain paragraphs. The current CV uses Normal-style paragraphs for visual headings; explicit compatibility labels/prefixes recognize those existing sections, employers, degrees, and subheadings. New visually formatted labels should be converted to true heading styles. Update `required_sections` if intentionally renaming Awards and Fellowships or Publications. Invalid exports, missing required sections, and empty sections fail before replacing the resume.
+
+Local sync and verification:
+
+```sh
+python3 tools/sync_resume.py
+python3 tools/sync_resume.py --source /path/to/resume.docx
+python3 -m unittest discover -s tests -v
+```
+
+An optional GitHub Actions secret `RESUME_SOURCE_URL` overrides the source export URL. If document access is restricted later, the workflow will fail until anonymous export is restored or an authenticated export integration is configured; a private Google Docs sharing link alone does not grant the workflow access. Do not place credentials in the document ID or committed configuration.
+
+All resume subheadings use `.resume-subheading`, separate from bullet lists. This applies to Education, Awards and Fellowships, Research experience, Teaching experience, Professional experience, Publications, Professional service, and Workshops and community service. Course projects and reports currently has no subheadings; future Heading 2 entries automatically receive the same style.

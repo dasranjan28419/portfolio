@@ -1,0 +1,51 @@
+name: Sync resume
+on:
+  schedule:
+    - cron: '23 16 * * 1' # Mondays, 16:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: resume-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test resume parser
+        run: python -m unittest discover -s tests -v
+      - name: Fetch and regenerate resume
+        env:
+          RESUME_SOURCE_URL: ${{ secrets.RESUME_SOURCE_URL }}
+        run: python tools/sync_resume.py
+      - name: Commit only changed resume files
+        id: commit
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- assets/resume.json resume/index.html
+          if git diff --cached --quiet; then
+            echo "Resume unchanged; no commit needed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update resume from source document"
+          git push origin "HEAD:$DEFAULT_BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "Resume updated and committed." >> "$GITHUB_STEP_SUMMARY"
+      - name: Deploy updated resume
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        # GITHUB_TOKEN pushes do not trigger push workflows; dispatch explicitly.
+        run: gh workflow run deploy.yml --ref "$DEFAULT_BRANCH"
