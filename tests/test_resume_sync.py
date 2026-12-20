@@ -39,6 +39,16 @@ class ResumeSyncTests(unittest.TestCase):
         self.assertIn('<li>Award<ul', html)
         self.assertNotIn('<li>Fellowships', html)
 
+    def test_numbered_publication_with_heading_style_remains_a_bullet(self):
+        props = '<w:pStyle w:val="Heading5"/><w:numPr><w:ilvl w:val="0"/><w:numId w:val="15"/></w:numPr>'
+        source = heading('Publications', 1)+heading('Under review', 2)+bullet('First paper')+p('Second paper', props)+bullet('Third paper')
+        data = parse_docx(docx(source), {})
+        blocks = data['sections'][0]['blocks']
+        self.assertEqual([b['type'] for b in blocks], ['heading', 'bullet', 'bullet', 'bullet'])
+        html = render_resume(data)
+        self.assertEqual(html.count('<ul'), 1)
+        self.assertIn('<li>Second paper</li>', html)
+
     def test_inherited_style_and_explicit_outline(self):
         styles = '<w:style w:styleId="Custom"><w:basedOn w:val="Heading1"/></w:style>'
         data = parse_docx(docx(p('Experience', '<w:pStyle w:val="Custom"/>')+p('Company', '<w:outlineLvl w:val="1"/>')+bullet('Work'), styles), {})

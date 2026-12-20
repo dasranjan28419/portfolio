@@ -55,6 +55,9 @@ def parse_docx(content, config):
                 level = 1
             num = p.find('w:pPr/w:numPr', NS)
             literal_bullet = re.match(r'^[●•*]\s+', text)
+            # List membership wins over incidental heading formatting on an item.
+            if num is not None or literal_bullet:
+                level = None
             # Compatibility for the current visually formatted (Normal-style) CV.
             if level is None and num is None and not literal_bullet:
                 if text in config.get('legacy_subheadings', []) or any(text.startswith(prefix) for prefix in config.get('legacy_subheading_prefixes', [])):
